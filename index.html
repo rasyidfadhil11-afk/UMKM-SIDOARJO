@@ -1,0 +1,166 @@
+<!DOCTYPE html><html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UMKM Sidoarjo Market</title>
+  <style>
+    * { box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+    body { margin: 0; background: #f4f6f8; color: #333; }header {
+  background: linear-gradient(135deg, #1e7f5c, #3fb984);
+  color: white;
+  padding: 30px 20px;
+  text-align: center;
+}
+
+header h1 { margin: 0; font-size: 2.5em; }
+header p { margin-top: 10px; font-size: 1.1em; }
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  background: #ffffff;
+  padding: 15px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+nav a {
+  text-decoration: none;
+  color: #1e7f5c;
+  font-weight: 600;
+}
+
+nav a:hover { color: #3fb984; }
+
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 50px 10%;
+  align-items: center;
+  gap: 30px;
+}
+
+.hero img {
+  width: 100%;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.hero-text h2 { font-size: 2em; margin-bottom: 15px; }
+.hero-text p { font-size: 1.1em; line-height: 1.6; }
+
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 25px;
+  background: #1e7f5c;
+  color: white;
+  border-radius: 30px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover { background: #3fb984; }
+
+section { padding: 50px 10%; }
+
+section h2 {
+  text-align: center;
+  margin-bottom: 40px;
+  color: #1e7f5c;
+  font-size: 2em;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.card {
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.card:hover { transform: translateY(-10px); }
+
+.card img { width: 100%; height: 200px; object-fit: cover; }
+
+.card-body { padding: 20px; }
+
+.card-body h3 { margin: 0 0 10px; }
+.price { color: #1e7f5c; font-weight: bold; font-size: 1.1em; }
+
+footer {
+  background: #1e7f5c;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 50px;
+}
+
+@media(max-width: 768px) {
+  .hero { grid-template-columns: 1fr; }
+}
+
+  </style>
+</head>
+<body>  <header>
+    <h1>UMKM Sidoarjo Market</h1>
+    <p>Produk Lokal • Kreatif • Berkualitas</p>
+  </header>  <nav>
+    <a href="#">Beranda</a>
+    <a href="#produk">Produk</a>
+    <a href="#tentang">Tentang</a>
+    <a href="#kontak">Kontak</a>
+  </nav>  <div class="hero">
+    <div class="hero-text">
+      <h2>Dukung UMKM Lokal Sidoarjo</h2>
+      <p>Temukan berbagai produk unggulan khas Sidoarjo mulai dari makanan olahan, kerajinan tangan, hingga produk kreatif UMKM.</p>
+      <a href="#produk" class="btn">Belanja Sekarang</a>
+    </div>
+    <img src="https://images.unsplash.com/photo-1528698827591-e19ccd7bc23d" alt="UMKM Sidoarjo">
+  </div>  <section id="produk">
+    <h2>Produk Unggulan</h2>
+    <div class="products">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1604908177225-6f14e1c8d6d6" />
+        <div class="card-body">
+          <h3>Krupuk Udang Sidoarjo</h3>
+          <p class="price">Rp25.000</p>
+          <a class="btn" href="#">Beli</a>
+        </div>
+      </div><div class="card">
+    <img src="https://images.unsplash.com/photo-1542834369-f10ebf06d3cb" />
+    <div class="card-body">
+      <h3>Batik Jetis</h3>
+      <p class="price">Rp150.000</p>
+      <a class="btn" href="#">Beli</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1585386959984-a41552231693" />
+    <div class="card-body">
+      <h3>Olahan Bandeng</h3>
+      <p class="price">Rp40.000</p>
+      <a class="btn" href="#">Beli</a>
+    </div>
+  </div>
+</div>
+
+  </section>  <section id="tentang">
+    <h2>Tentang Kami</h2>
+    <p style="text-align:center; max-width:800px; margin:auto;">
+      UMKM Sidoarjo Market adalah platform e-commerce sederhana untuk membantu pelaku UMKM di Sidoarjo memasarkan produknya secara digital dan menjangkau pasar yang lebih luas.
+    </p>
+  </section>  <section id="kontak">
+    <h2>Kontak</h2>
+    <p style="text-align:center;">WhatsApp: 08xxxxxxxxxx<br>Email: umkmsidoarjo@email.com</p>
+  </section>  <footer>
+    <p>&copy; 2025 UMKM Sidoarjo Market. Bangga Produk Lokal.</p>
+  </footer></body>
+  </html>
